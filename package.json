@@ -27,7 +27,7 @@
     "chalk": "^3.0.0",
     "faker": "^4.1.0",
     "inquirer": "^7.0.0",
-    "pdffiller": "0.0.11"
+    "pdffiller": "1.0.0"
   },
   "devDependencies": {
     "prettier": "^1.19.1"
